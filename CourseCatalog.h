@@ -5,8 +5,8 @@
 struct CourseInfo {
     std::string name;
     std::string code;
-    std::string faculty; // Կուրսի համարը (3**-6**)
-    std::string dean;    // Քոլեջի անվանումը
+    std::string faculty; 
+    std::string dean;   
     std::string leader;
 };
 
